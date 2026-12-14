@@ -1,0 +1,53 @@
+section,comparison,n_pd,n_other,auc,ci_low,ci_high
+A. PD vs ET (ALL),confounds (sex + age + watch + DBS),276,28.0,0.536,0.414,0.663
+A. PD vs ET (ALL),questionnaire,276,28.0,0.8,0.71,0.883
+A. PD vs ET (ALL),family history + alcohol response,276,28.0,0.597,0.455,0.732
+A. PD vs ET (ALL),clinical markers,276,28.0,0.844,0.777,0.908
+A. PD vs ET (ALL),signal,276,28.0,0.91,0.863,0.951
+A. PD vs ET (ALL),signal + clinical markers,276,28.0,0.91,0.864,0.951
+A. PD vs ET (ALL),single marker: kinetic_trem_unaff,276,28.0,0.848,0.78,0.91
+A. PD vs ET (ALL),single marker: kinetic_trem_aff,276,28.0,0.822,0.745,0.894
+A. PD vs ET (ALL),single marker: rest_vs_post_aff,276,28.0,0.542,0.421,0.674
+A. PD vs ET (SERIES4),confounds (sex + age + watch + DBS),183,22.0,0.467,0.324,0.619
+A. PD vs ET (SERIES4),questionnaire,183,22.0,0.829,0.726,0.915
+A. PD vs ET (SERIES4),family history + alcohol response,183,22.0,0.59,0.42,0.757
+A. PD vs ET (SERIES4),clinical markers,183,22.0,0.846,0.762,0.919
+A. PD vs ET (SERIES4),signal,183,22.0,0.906,0.849,0.954
+A. PD vs ET (SERIES4),signal + clinical markers,183,22.0,0.907,0.852,0.955
+A. PD vs ET (SERIES4),single marker: kinetic_trem_unaff,183,22.0,0.877,0.81,0.932
+A. PD vs ET (SERIES4),single marker: kinetic_trem_aff,183,22.0,0.84,0.747,0.917
+A. PD vs ET (SERIES4),single marker: rest_vs_post_aff,183,22.0,0.558,0.418,0.69
+A. PD vs ET (SERIES4-noDBS),confounds (sex + age + watch + DBS),152,15.0,0.468,0.301,0.615
+A. PD vs ET (SERIES4-noDBS),questionnaire,152,15.0,0.861,0.724,0.976
+A. PD vs ET (SERIES4-noDBS),family history + alcohol response,152,15.0,0.549,0.334,0.744
+A. PD vs ET (SERIES4-noDBS),clinical markers,152,15.0,0.823,0.704,0.936
+A. PD vs ET (SERIES4-noDBS),signal,152,15.0,0.886,0.803,0.957
+A. PD vs ET (SERIES4-noDBS),signal + clinical markers,152,15.0,0.888,0.81,0.957
+A. PD vs ET (SERIES4-noDBS),single marker: kinetic_trem_unaff,152,15.0,0.903,0.841,0.956
+A. PD vs ET (SERIES4-noDBS),single marker: kinetic_trem_aff,152,15.0,0.861,0.753,0.947
+A. PD vs ET (SERIES4-noDBS),single marker: rest_vs_post_aff,152,15.0,0.568,0.415,0.729
+A. PD vs ET (MATCHED),confounds (sex + age + watch + DBS),22,22.0,0.539,0.411,0.686
+A. PD vs ET (MATCHED),questionnaire,22,22.0,0.729,0.595,0.86
+A. PD vs ET (MATCHED),clinical markers,22,22.0,0.859,0.738,0.963
+A. PD vs ET (MATCHED),signal,22,22.0,0.897,0.806,0.971
+A. PD vs ET (MATCHED),single marker: kinetic_trem_unaff,22,22.0,0.886,0.756,0.975
+B. unseen conditions (Series 4),PD vs Essential Tremor (seen),183,22.0,0.875,0.788,0.95
+B. unseen conditions (Series 4),PD vs Essential Tremor (unseen),183,22.0,0.825,0.72,0.917
+B. unseen conditions (Series 4),PD vs Atypical Parkinsonism (seen),183,13.0,0.73,0.591,0.851
+B. unseen conditions (Series 4),PD vs Atypical Parkinsonism (unseen),183,13.0,0.657,0.54,0.768
+B. unseen conditions (Series 4),PD vs Other Movement Disorders (seen),183,57.0,0.729,0.656,0.798
+B. unseen conditions (Series 4),PD vs Other Movement Disorders (unseen),183,57.0,0.651,0.575,0.724
+B. unseen conditions (Series 4),PD vs Multiple Sclerosis (seen),183,11.0,0.661,0.497,0.819
+B. unseen conditions (Series 4),PD vs Multiple Sclerosis (unseen),183,11.0,0.632,0.458,0.797
+C. tremor vs rigid (all),confounds (sex + age + watch + DBS),52,112.0,0.375,0.287,0.467
+C. tremor vs rigid (all),questionnaire,52,112.0,0.537,0.446,0.629
+C. tremor vs rigid (all),clinical markers,52,112.0,0.837,0.771,0.897
+C. tremor vs rigid (all),signal,52,112.0,0.863,0.794,0.924
+C. tremor vs rigid (Series 4),confounds (sex + age + watch + DBS),34,76.0,0.19,0.113,0.276
+C. tremor vs rigid (Series 4),questionnaire,34,76.0,0.567,0.453,0.673
+C. tremor vs rigid (Series 4),clinical markers,34,76.0,0.801,0.716,0.877
+C. tremor vs rigid (Series 4),signal,34,76.0,0.83,0.738,0.909
+C. three subtypes,signal (balanced accuracy),244,,0.522,0.49,0.552
+C. PD subtype vs DD (Series 4),tremor PD vs DD,34,103.0,0.668,0.554,0.773
+C. PD subtype vs DD (Series 4),mixed PD vs DD,52,103.0,0.808,0.73,0.879
+C. PD subtype vs DD (Series 4),rigid PD vs DD,76,103.0,0.782,0.714,0.845

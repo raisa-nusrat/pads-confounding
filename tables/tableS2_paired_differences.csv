@@ -1,0 +1,57 @@
+task,setting,comparison,diff,ci_low,ci_high,p
+PD vs DD,CONTROLLED,signal - questionnaire,0.009,-0.107,0.12,0.844
+PD vs DD,CONTROLLED,signal + questionnaire - questionnaire,0.049,-0.049,0.139,0.313
+PD vs DD,CONTROLLED,signal + questionnaire - signal,0.041,-0.008,0.093,0.115
+PD vs DD,CONTROLLED,signal - confounds (sex + age + watch),0.158,0.029,0.278,0.016
+PD vs HC,MATCHED,signal - questionnaire,-0.034,-0.138,0.069,0.487
+PD vs HC,MATCHED,signal + questionnaire - questionnaire,0.023,-0.047,0.105,0.606
+PD vs HC,MATCHED,signal + questionnaire - signal,0.056,0.017,0.112,0.003
+PD vs HC,MATCHED,signal - confounds (sex + age + watch),0.397,0.318,0.463,0.0
+PD vs HC,MATCHED-noDBS,signal - questionnaire,-0.042,-0.148,0.057,0.405
+PD vs HC,MATCHED-noDBS,signal + questionnaire - questionnaire,0.023,-0.051,0.105,0.542
+PD vs HC,MATCHED-noDBS,signal + questionnaire - signal,0.066,0.019,0.122,0.003
+PD vs HC,MATCHED-noDBS,signal - confounds (sex + age + watch),0.383,0.294,0.454,0.0
+PD vs HC,FULL,signal - questionnaire,-0.042,-0.09,0.006,0.088
+PD vs HC,FULL,signal + questionnaire - questionnaire,0.031,0.007,0.059,0.01
+PD vs HC,FULL,signal + questionnaire - signal,0.073,0.041,0.107,0.0
+PD vs HC,FULL,signal - confounds (sex + age + watch),0.24,0.164,0.32,0.0
+PD vs DD,FULL,signal - questionnaire,-0.002,-0.082,0.075,0.928
+PD vs DD,FULL,signal + questionnaire - questionnaire,0.044,-0.024,0.111,0.211
+PD vs DD,FULL,signal + questionnaire - signal,0.046,0.012,0.08,0.008
+PD vs DD,FULL,signal - confounds (sex + age + watch),0.05,-0.034,0.132,0.242
+PD vs DD,SERIES4,signal - questionnaire,0.008,-0.075,0.098,0.864
+PD vs DD,SERIES4,signal + questionnaire - questionnaire,0.061,-0.013,0.145,0.128
+PD vs DD,SERIES4,signal + questionnaire - signal,0.053,0.02,0.086,0.0
+PD vs DD,SERIES4,signal - confounds (sex + age + watch),0.097,0.006,0.189,0.036
+PD vs DD,MATCHED-noDBS,signal - questionnaire,0.022,-0.119,0.171,0.775
+PD vs DD,MATCHED-noDBS,signal + questionnaire - questionnaire,0.053,-0.063,0.175,0.391
+PD vs DD,MATCHED-noDBS,signal + questionnaire - signal,0.031,-0.027,0.095,0.397
+PD vs DD,MATCHED-noDBS,signal - confounds (sex + age + watch),0.217,0.12,0.304,0.0
+PD vs DD,MATCHED,signal - questionnaire,-0.002,-0.122,0.11,0.983
+PD vs DD,MATCHED,signal + questionnaire - questionnaire,0.038,-0.062,0.135,0.479
+PD vs DD,MATCHED,signal + questionnaire - signal,0.04,-0.011,0.097,0.121
+PD vs DD,MATCHED,signal - confounds (sex + age + watch),0.196,0.106,0.279,0.0
+PD vs DD,SIZE-MATCHED,signal - questionnaire,-0.026,-0.191,0.109,0.768
+PD vs DD,SIZE-MATCHED,signal + questionnaire - questionnaire,0.027,-0.107,0.151,0.572
+PD vs DD,SIZE-MATCHED,signal + questionnaire - signal,0.053,0.01,0.103,0.015
+PD vs DD,SIZE-MATCHED,signal - confounds (sex + age + watch),0.048,-0.074,0.169,0.472
+PD vs HC,AUTHORS,signal - questionnaire,-0.049,-0.12,0.022,0.163
+PD vs HC,AUTHORS,signal + questionnaire - questionnaire,0.033,-0.008,0.075,0.124
+PD vs HC,AUTHORS,signal + questionnaire - signal,0.082,0.041,0.133,0.0
+PD vs HC,AUTHORS,signal - confounds (sex + age + watch),0.386,0.26,0.516,0.0
+PD vs HC,SERIES4,signal - questionnaire,-0.013,-0.083,0.052,0.751
+PD vs HC,SERIES4,signal + questionnaire - questionnaire,0.043,-0.004,0.089,0.075
+PD vs HC,SERIES4,signal + questionnaire - signal,0.056,0.027,0.091,0.0
+PD vs HC,SERIES4,signal - confounds (sex + age + watch),0.269,0.163,0.381,0.0
+PD vs HC,CONTROLLED,signal - questionnaire,-0.058,-0.163,0.039,0.262
+PD vs HC,CONTROLLED,signal + questionnaire - questionnaire,0.018,-0.034,0.082,0.521
+PD vs HC,CONTROLLED,signal + questionnaire - signal,0.075,0.027,0.138,0.002
+PD vs HC,CONTROLLED,signal - confounds (sex + age + watch),0.466,0.282,0.635,0.0
+PD vs HC,SIZE-MATCHED,signal - questionnaire,-0.053,-0.167,0.049,0.324
+PD vs HC,SIZE-MATCHED,signal + questionnaire - questionnaire,0.028,-0.041,0.103,0.447
+PD vs HC,SIZE-MATCHED,signal + questionnaire - signal,0.081,0.025,0.157,0.001
+PD vs HC,SIZE-MATCHED,signal - confounds (sex + age + watch),0.234,0.093,0.419,0.002
+PD vs DD,AUTHORS,signal - questionnaire,0.054,-0.054,0.161,0.325
+PD vs DD,AUTHORS,signal + questionnaire - questionnaire,0.09,-0.004,0.19,0.064
+PD vs DD,AUTHORS,signal + questionnaire - signal,0.036,-0.003,0.078,0.072
+PD vs DD,AUTHORS,signal - confounds (sex + age + watch),0.166,0.054,0.279,0.004
