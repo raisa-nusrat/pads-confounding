@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+data/signals.npy
+data/features.csv
+data/clinical_features.csv
+data/labels.csv
+results/*.pkl
+results/*.npz
+logs/

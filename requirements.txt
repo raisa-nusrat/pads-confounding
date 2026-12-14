@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+scikit-learn>=1.3
+matplotlib
+# optional, for the learned baselines (a7, a8)
+torch
+sktime
+numba
